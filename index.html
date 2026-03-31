@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Mini Projet Pydroid3</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            text-align: center;
+        }
+
+        .container {
+            margin-top: 100px;
+        }
+
+        h1 {
+            font-size: 40px;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        p {
+            font-size: 18px;
+            opacity: 0.8;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 12px 25px;
+            font-size: 18px;
+            border: none;
+            border-radius: 25px;
+            background: #ff9800;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #e68900;
+            transform: scale(1.1);
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Bienvenue 👋</h1>
+        <p>Teste ton premier projet HTML + CSS sur Pydroid3</p>
+        <button onclick="changerTexte()">Clique-moi</button>
+        <p id="message"></p>
+    </div>
+
+    <script>
+        function changerTexte() {
+            document.getElementById("message").innerText = "🔥 Bravo ! Ton code fonctionne parfaitement.";
+        }
+    </script>
+
+</body>
+</html>
